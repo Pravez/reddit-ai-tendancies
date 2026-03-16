@@ -1,0 +1,5 @@
+database_url = "postgres://postgres:postgres@localhost:5432/postgres"
+
+openai_model = "ministral-3:3b"
+openai_endpoint = ""
+openai_api_key = ""

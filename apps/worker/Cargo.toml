@@ -1,0 +1,23 @@
+[package]
+name = "worker"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+sqlx = { version = "0.8", features = ["postgres", "runtime-tokio-rustls"] }
+config = "0.15.21"
+thiserror = "2.0.18"
+serde_derive = "1.0.228"
+serde = "1.0.228"
+log = "0.4.29"
+roux = "2.2.15"
+rig-core = "0.32.0"
+anyhow = "1.0.102"
+opentelemetry = "0.31.0"
+opentelemetry-otlp = "0.31.0"
+opentelemetry-stdout = "0.31.0"
+opentelemetry_sdk = "0.31.0"
+tracing-opentelemetry = "0.32.1"
+tracing-subscriber = "0.3.23"
+futures = "0.3.32"
